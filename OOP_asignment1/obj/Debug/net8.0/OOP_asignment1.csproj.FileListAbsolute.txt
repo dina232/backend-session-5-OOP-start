@@ -1,0 +1,14 @@
+E:\backend course\session5\OOP_asignment1\bin\Debug\net8.0\OOP_asignment1.exe
+E:\backend course\session5\OOP_asignment1\bin\Debug\net8.0\OOP_asignment1.deps.json
+E:\backend course\session5\OOP_asignment1\bin\Debug\net8.0\OOP_asignment1.runtimeconfig.json
+E:\backend course\session5\OOP_asignment1\bin\Debug\net8.0\OOP_asignment1.dll
+E:\backend course\session5\OOP_asignment1\bin\Debug\net8.0\OOP_asignment1.pdb
+E:\backend course\session5\OOP_asignment1\obj\Debug\net8.0\OOP_asignment1.GeneratedMSBuildEditorConfig.editorconfig
+E:\backend course\session5\OOP_asignment1\obj\Debug\net8.0\OOP_asignment1.AssemblyInfoInputs.cache
+E:\backend course\session5\OOP_asignment1\obj\Debug\net8.0\OOP_asignment1.AssemblyInfo.cs
+E:\backend course\session5\OOP_asignment1\obj\Debug\net8.0\OOP_asignment1.csproj.CoreCompileInputs.cache
+E:\backend course\session5\OOP_asignment1\obj\Debug\net8.0\OOP_asignment1.dll
+E:\backend course\session5\OOP_asignment1\obj\Debug\net8.0\refint\OOP_asignment1.dll
+E:\backend course\session5\OOP_asignment1\obj\Debug\net8.0\OOP_asignment1.pdb
+E:\backend course\session5\OOP_asignment1\obj\Debug\net8.0\OOP_asignment1.genruntimeconfig.cache
+E:\backend course\session5\OOP_asignment1\obj\Debug\net8.0\ref\OOP_asignment1.dll

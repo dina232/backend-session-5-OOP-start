@@ -1,0 +1,14 @@
+E:\backend course\session5\CookiesClass\bin\Debug\net8.0\CookiesClass.exe
+E:\backend course\session5\CookiesClass\bin\Debug\net8.0\CookiesClass.deps.json
+E:\backend course\session5\CookiesClass\bin\Debug\net8.0\CookiesClass.runtimeconfig.json
+E:\backend course\session5\CookiesClass\bin\Debug\net8.0\CookiesClass.dll
+E:\backend course\session5\CookiesClass\bin\Debug\net8.0\CookiesClass.pdb
+E:\backend course\session5\CookiesClass\obj\Debug\net8.0\CookiesClass.GeneratedMSBuildEditorConfig.editorconfig
+E:\backend course\session5\CookiesClass\obj\Debug\net8.0\CookiesClass.AssemblyInfoInputs.cache
+E:\backend course\session5\CookiesClass\obj\Debug\net8.0\CookiesClass.AssemblyInfo.cs
+E:\backend course\session5\CookiesClass\obj\Debug\net8.0\CookiesClass.csproj.CoreCompileInputs.cache
+E:\backend course\session5\CookiesClass\obj\Debug\net8.0\CookiesClass.dll
+E:\backend course\session5\CookiesClass\obj\Debug\net8.0\refint\CookiesClass.dll
+E:\backend course\session5\CookiesClass\obj\Debug\net8.0\CookiesClass.pdb
+E:\backend course\session5\CookiesClass\obj\Debug\net8.0\CookiesClass.genruntimeconfig.cache
+E:\backend course\session5\CookiesClass\obj\Debug\net8.0\ref\CookiesClass.dll
