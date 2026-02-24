@@ -1,18 +1,18 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "E:\\backend course\\session5\\ToDo List\\",
+  "WorkspaceRootPath": "E:\\backend course\\OOP\\session5\\ToDo List\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{407273F1-989D-4E55-8B44-81B4BC194F01}|ToDo List.csproj|e:\\backend course\\session5\\todo list\\todolist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{407273F1-989D-4E55-8B44-81B4BC194F01}|ToDo List.csproj|solutionrelative:todolist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\backend course\\OOP\\session5\\ToDo List\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{407273F1-989D-4E55-8B44-81B4BC194F01}|ToDo List.csproj|e:\\backend course\\session5\\todo list\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{407273F1-989D-4E55-8B44-81B4BC194F01}|ToDo List.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\backend course\\OOP\\session5\\ToDo List\\ToDoList.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ToDoList.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{407273F1-989D-4E55-8B44-81B4BC194F01}|ToDo List.csproj|e:\\backend course\\session5\\todo list\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{407273F1-989D-4E55-8B44-81B4BC194F01}|ToDo List.csproj|solutionrelative:item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\backend course\\OOP\\session5\\ToDo List\\Item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -30,39 +30,37 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "ToDoList.cs",
-              "DocumentMoniker": "E:\\backend course\\session5\\ToDo List\\ToDoList.cs",
+              "DocumentMoniker": "E:\\backend course\\OOP\\session5\\ToDo List\\ToDoList.cs",
               "RelativeDocumentMoniker": "ToDoList.cs",
-              "ToolTip": "E:\\backend course\\session5\\ToDo List\\ToDoList.cs",
+              "ToolTip": "E:\\backend course\\OOP\\session5\\ToDo List\\ToDoList.cs",
               "RelativeToolTip": "ToDoList.cs",
-              "ViewState": "AgIAABwAAABAamZmZmYAwBQAAAAmAAAAAAAAAA==",
+              "ViewState": "AgIAADAAAADAzMzMzMwqwDwAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-20T01:39:06.591Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-20T01:39:06.591Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "Item.cs",
-              "DocumentMoniker": "E:\\backend course\\session5\\ToDo List\\Item.cs",
+              "DocumentMoniker": "E:\\backend course\\OOP\\session5\\ToDo List\\Item.cs",
               "RelativeDocumentMoniker": "Item.cs",
-              "ToolTip": "E:\\backend course\\session5\\ToDo List\\Item.cs",
+              "ToolTip": "E:\\backend course\\OOP\\session5\\ToDo List\\Item.cs",
               "RelativeToolTip": "Item.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-20T01:38:11.833Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-20T01:38:11.833Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "E:\\backend course\\session5\\ToDo List\\Program.cs",
+              "DocumentMoniker": "E:\\backend course\\OOP\\session5\\ToDo List\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "E:\\backend course\\session5\\ToDo List\\Program.cs",
+              "ToolTip": "E:\\backend course\\OOP\\session5\\ToDo List\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-20T00:44:46.166Z",
               "EditorCaption": ""
